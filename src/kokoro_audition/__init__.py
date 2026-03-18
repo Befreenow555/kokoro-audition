@@ -1,0 +1,9 @@
+# src/kokoro_audition/__init__.py
+"""kokoro-audition — Reusable voice audition and TTS toolkit."""
+__version__ = "0.1.0"
+
+from .models import (
+    Voice, Character, RankedVoice, AuditionResult,
+    TimedSegment, SubtitleTrack,
+)
+from .config import PRESETS, default_model_cache

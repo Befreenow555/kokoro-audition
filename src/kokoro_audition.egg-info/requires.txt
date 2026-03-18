@@ -1,0 +1,10 @@
+kokoro>=0.7.16
+torch>=2.0
+numpy>=2.0
+scipy>=1.10
+pydub>=0.25
+huggingface-hub>=0.20
+
+[dev]
+pytest>=8.0
+pytest-cov

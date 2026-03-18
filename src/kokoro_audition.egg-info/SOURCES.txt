@@ -1,0 +1,12 @@
+LICENSE
+README.md
+pyproject.toml
+src/kokoro_audition/__init__.py
+src/kokoro_audition/config.py
+src/kokoro_audition/models.py
+src/kokoro_audition.egg-info/PKG-INFO
+src/kokoro_audition.egg-info/SOURCES.txt
+src/kokoro_audition.egg-info/dependency_links.txt
+src/kokoro_audition.egg-info/requires.txt
+src/kokoro_audition.egg-info/top_level.txt
+tests/test_models.py

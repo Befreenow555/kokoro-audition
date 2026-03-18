@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kokoro-audition"
+version = "0.1.0"
+description = "Reusable voice audition and TTS toolkit powered by Kokoro"
+license = "Apache-2.0"
+requires-python = ">=3.12"
+authors = [{ name = "Tim Munnik", email = "timmunnik@gmail.com" }]
+dependencies = [
+    "kokoro>=0.7.16",
+    "torch>=2.0",
+    "numpy>=2.0",
+    "scipy>=1.10",
+    "pydub>=0.25",
+    "huggingface-hub>=0.20",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pytest-cov"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
