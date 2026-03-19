@@ -11,3 +11,4 @@ from .engine import KokoroEngine
 from .postprocess import PostProcessor
 from .media import MediaPipeline
 from .matcher import VoiceMatcher
+from .auditioner import Auditioner
