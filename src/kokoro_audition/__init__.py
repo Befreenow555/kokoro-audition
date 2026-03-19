@@ -10,3 +10,4 @@ from .config import PRESETS, default_model_cache
 from .engine import KokoroEngine
 from .postprocess import PostProcessor
 from .media import MediaPipeline
+from .matcher import VoiceMatcher
